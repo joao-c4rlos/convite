@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Convite Especial 💕</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <main class="phone">
+    <!-- Tela 1: Convite Inicial -->
+    <section class="screen active" id="screen-1">
+      <p class="hint-message" id="hint-message"></p>
+      <div class="emoji-large" id="emoji-screen-1">🙏</div>
+      <h1 class="title title-small">Ei gatinha, topa um date comigo? 😏 😏</h1>
+      <div class="buttons-area" id="buttons-area-1">
+        <button class="btn btn-primary btn-large" id="btn-sim">SIM</button>
+        <button class="btn btn-secondary btn-small" id="btn-nao">NÃO</button>
+      </div>
+    </section>
+
+    <!-- Tela 2: Confirmação -->
+    <section class="screen" id="screen-2">
+      <div class="emoji-large">😏🌹</div>
+      <h1 class="title title-small">Sabia que cê ia aceitar... rs</h1>
+      <button class="btn btn-primary btn-large" id="btn-proximo">
+        PRÓXIMO <span class="btn-icon">→</span>
+      </button>
+    </section>
+
+    <!-- Tela 3: Agendamento -->
+    <section class="screen" id="screen-3">
+      <div class="emoji-large">📅</div>
+      <h1 class="title">QUANDO VOCÊ TÁ LIVRE?</h1>
+      <div class="form-group">
+        <label for="date-input">Escolhe a data</label>
+        <input type="date" id="date-input" class="input-field">
+      </div>
+      <div class="form-group">
+        <label for="time-input">Escolhe o horário</label>
+        <input type="time" id="time-input" class="input-field">
+      </div>
+      <button class="btn btn-primary btn-large" id="btn-data">SELECIONAR A DATA</button>
+    </section>
+
+    <!-- Tela 4: Comida -->
+    <section class="screen" id="screen-4">
+      <h1 class="title">O QUE TÁ AFIM? 😏</h1>
+      <div class="grid-options" id="food-grid">
+        <button class="option-btn" data-value="Hambúrguer" data-icon="🍔">
+          <span class="option-icon">🍔</span>
+          <span class="option-label">Hambúrguer</span>
+        </button>
+        <button class="option-btn" data-value="Sushi" data-icon="🍣">
+          <span class="option-icon">🍣</span>
+          <span class="option-label">Sushi</span>
+        </button>
+        <button class="option-btn" data-value="Massas" data-icon="🍝">
+          <span class="option-icon">🍝</span>
+          <span class="option-label">Massas</span>
+        </button>
+        <button class="option-btn" data-value="Pizza" data-icon="🍕">
+          <span class="option-icon">🍕</span>
+          <span class="option-label">Pizza</span>
+        </button>
+        <button class="option-btn" data-value="Comida Mexicana" data-icon="🌮">
+          <span class="option-icon">🌮</span>
+          <span class="option-label">Comida Mexicana</span>
+        </button>
+        <button class="option-btn" data-value="Comida Chinesa" data-icon="🥡">
+          <span class="option-icon">🥡</span>
+          <span class="option-label">Comida Chinesa</span>
+        </button>
+        <button class="option-btn" data-value="Comida Árabe" data-icon="🥙">
+          <span class="option-icon">🥙</span>
+          <span class="option-label">Comida Árabe</span>
+        </button>
+      </div>
+      <button class="btn btn-primary btn-large" id="btn-bora">BORA! 💕</button>
+    </section>
+
+    <!-- Tela 5: Atividade -->
+    <section class="screen" id="screen-5">
+      <div class="emoji-large">☀️</div>
+      <h1 class="title title-small">O que mais?</h1>
+      <div class="grid-options" id="activity-grid">
+        <button class="option-btn" data-value="Cinema" data-icon="🎬">
+          <span class="option-icon">🎬</span>
+          <span class="option-label">Cinema</span>
+        </button>
+        <button class="option-btn" data-value="Parque" data-icon="🌳">
+          <span class="option-icon">🌳</span>
+          <span class="option-label">Parque</span>
+        </button>
+        <button class="option-btn" data-value="Só jantar" data-icon="🍽️">
+          <span class="option-icon">🍽️</span>
+          <span class="option-label">Só jantar</span>
+        </button>
+        <button class="option-btn" data-value="Jogos" data-icon="🎮">
+          <span class="option-icon">🎮</span>
+          <span class="option-label">Jogos</span>
+        </button>
+      </div>
+      <button class="btn btn-primary btn-large" id="btn-vibe">ISSO PARECE LEGAL!</button>
+    </section>
+
+    <!-- Tela 6: Confirmação Final -->
+    <section class="screen" id="screen-6">
+      <div class="emoji-large penguin">🐧🕶️🌹</div>
+      <h1 class="title title-final title-small">Tô contigo, pretinha. 💙</h1>
+      <p class="subtitle">Fica pronta que eu vou te buscar 🚗</p>
+      <div class="summary-card" id="summary-card">
+        <div class="summary-row">
+          <span class="summary-label">📅 Data</span>
+          <span class="summary-value" id="summary-date">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">🕐 Hora</span>
+          <span class="summary-value" id="summary-time">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">🍽️ Comida</span>
+          <span class="summary-value" id="summary-food">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="summary-label">✨ Atividade</span>
+          <span class="summary-value" id="summary-activity">—</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
